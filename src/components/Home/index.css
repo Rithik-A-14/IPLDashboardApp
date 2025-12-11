@@ -1,0 +1,63 @@
+* {
+  font-family: Bree Serif;
+  color: #ffffff;
+  margin: 0px;
+}
+
+.IPL-bg {
+  min-height: 100vh;
+  height: 100%;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.titel-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.team-card {
+  padding-left: 0px;
+  padding: 30px;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+@media screen and (max-width: 576px) {
+  .IPL-bg {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+  }
+
+  .titel-img {
+    width: 36px;
+  }
+
+  .titel {
+    font-size: 22px;
+    font-weight: 600;
+  }
+}
+
+@media screen and (min-width: 576px) {
+  .IPL-bg {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  }
+
+  .titel-img {
+    width: 56px;
+  }
+
+  .titel {
+    font-size: 56px;
+    font-weight: 700;
+  }
+}

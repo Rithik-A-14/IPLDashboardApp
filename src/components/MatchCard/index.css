@@ -1,0 +1,63 @@
+.recent-match-list-item {
+  max-width: 300px;
+  min-width: 160px;
+  height: 500px;
+  border-radius: 16px;
+  background-color: #0f172a;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.img-team {
+  height: 200px;
+}
+
+.text-heading {
+  text-align: center;
+}
+
+.green {
+  color: #18ed66;
+}
+
+.red {
+  color: #e31a1a;
+}
+
+@media screen and (max-width: 576px) {
+  .recent-match-list-item {
+    width: 180px;
+    height: 360px;
+  }
+
+  .img-team {
+    width: 100px;
+    height: 130px;
+  }
+
+  .green{
+    font-size: 20px;
+  }
+
+  .red{
+    font-size: 20px;
+  }
+}
+
+@media screen and (min-width: 576px) {
+  .recent-match-list-item {
+    width: 280px;
+  }
+
+  .green{
+    font-size: 30px;
+  }
+
+  .red{
+    font-size: 30px;
+  }
+}
